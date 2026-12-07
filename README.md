@@ -4,13 +4,22 @@
 
 **AI / Data Engineer** at [Carver Advanced Systems](https://carver-as.com) · Barcelona
 
-LLMs · GraphRAG · Knowledge Graphs · AI on Mainframe code (COBOL/JCL)
+I build AI that reads code nobody wants to read: LLMs, GraphRAG and Knowledge Graphs over mainframe COBOL/JCL.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.eduardferre.dev-B78BFF?style=flat&logo=astro&logoColor=white)](https://portfolio.eduardferre.dev)
-[![Hub](https://img.shields.io/badge/Hub-eduardferre.dev-22D3EE?style=flat&logoColor=white)](https://eduardferre.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardferre-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardferre)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3993--8186-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-3993-8186)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Eduard_Ferré-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=QzWcWCQAAAAJ)
+<p>
+  <a href="https://portfolio.eduardferre.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-B78BFF?style=for-the-badge&logo=astro&logoColor=white"></a>
+  <a href="https://eduardferre.dev"><img alt="Hub" src="https://img.shields.io/badge/Hub-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/eduardferre"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://orcid.org/0009-0003-3993-8186"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=QzWcWCQAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"></a>
+</p>
+
+<img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eduardferre&theme=tokyonight">
+
+<p>
+  <img height="165" alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eduardferre&theme=tokyonight">
+  <img height="165" alt="GitHub streak" src="https://streak-stats.demolab.com?user=eduardferre&theme=tokyonight&hide_border=true">
+</p>
 
 </div>
 
@@ -22,7 +31,7 @@ LLMs · GraphRAG · Knowledge Graphs · AI on Mainframe code (COBOL/JCL)
 - **Knowledge Graph + GraphRAG for codebase intelligence** — multi-repository graphs (COBOL/JCL, Java, JS/TS, Python) built from AST parsing (ANTLR4), enriched by LLMs, indexed in Neo4j and queried with hybrid retrieval and tool calling.
 - **AI governance** — a LiteLLM-based proxy shaped as a product.
 
-Client names stay private (NDA) — the details are on my [portfolio](https://portfolio.eduardferre.dev).
+Clients stay under NDA; more detail on my [portfolio](https://portfolio.eduardferre.dev).
 
 ### 🛠️ Stack
 
@@ -43,4 +52,4 @@ Double degree in Aerospace Systems Engineering and Telematics Engineering (UPC) 
 
 ### 📫 Contact
 
-[eduardferresanchez@gmail.com](mailto:eduardferresanchez@gmail.com) · open to interesting problems that look messy at first.
+[eduardferresanchez@gmail.com](mailto:eduardferresanchez@gmail.com) · always up for problems that look messy at first.
