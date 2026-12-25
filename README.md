@@ -2,7 +2,7 @@
 
 # Hi, I'm Eduard 👋
 
-**AI / Data Engineer** at [Carver Advanced Systems](https://carver-as.com) · Barcelona
+**AI Engineer** at [Carver Advanced Systems](https://carver-as.com) · Barcelona
 
 I build AI that reads code nobody wants to read: LLMs, GraphRAG and Knowledge Graphs over mainframe COBOL/JCL.
 
